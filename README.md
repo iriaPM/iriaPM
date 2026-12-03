@@ -8,6 +8,7 @@
 Software Engineer at Workhuman, Computer Science graduate (1st Class Honours) from [TU Dublin](https://www.tudublin.ie/), passionate about software development, AI/ML, and full-stack development.  
 Experienced in Kotlin Compose and SwiftUI, with a focus on Android development, through industry internships and personal projects.  
 Multilingual (English, Spanish) and adaptable, eager to contribute to innovative software solutions.  
+I like to build mobile applications that are useful for my day to day, even if there are a million apps that do the same, I like to practice and make it my own. 
 
 ---
 ## Software Engineer I @ Workhuman
@@ -22,7 +23,7 @@ Multilingual (English, Spanish) and adaptable, eager to contribute to innovative
 ## Featured Projects
 
 
-* [TDAM](https://github.com/iriaPM/TDAM) — react native app, to explore artworks from public museums.
+* [TDAM](https://github.com/iriaPM/TDAM) — Full-stack, react native app + springboot + postgreSQL, to explore artworks from public museums. 
 * [Album Finder](https://github.com/iriaPM/AlbumFinder) — iOS app using LastFM API to search & save music albums.
 * [Restaurant Review App](https://github.com/TU856-MSD-24/Group01_MSD_Project) — Android app in Kotlin with Compose.
 * [Library Website](https://github.com/iriaPM/Library-Website) — PHP + MySQL database integration.
